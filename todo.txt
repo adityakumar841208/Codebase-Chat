@@ -1,0 +1,2 @@
+state management, 
+upload the codebase - vector.db
